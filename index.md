@@ -5,8 +5,7 @@ title: Home
 
 I'm a first-year MS Robotics at CMU, advised by [Basti Scherer](https://www.ri.cmu.edu/ri-faculty/sebastian-scherer/).
 
-I'm interested in learning abstractions for planning, especially in multi-agent and human-robot interaction scenarios. 
-In practice I draw from task-and-motion planning, theory-of-mind, program synthesis, and neurosymbolic AI.
+I'm interested in learning abstractions for planning, especially in multi-agent and human-robot interaction scenarios.
 
 <!-- I want to build systems that can **continually** acquire and reason about both **explicit** and **implicit** knowledge to act in the real world alongside humans. -->
 
