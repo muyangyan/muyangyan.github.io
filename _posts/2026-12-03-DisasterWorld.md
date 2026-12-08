@@ -2,7 +2,7 @@
 layout: post
 title:  "[DisasterWorld: A Benchmark for Survivor Search in Immediate Post-Disaster Response](https://arxiv.org/abs/2612.06219)"
 date:   2026-12-03
-image: /images/DisasterWorld.jpg
+image: /images/DisasterWorld.gif
 categories: research
 venue: ICRA'27 (Under Review)
 author: "Muyang Yan"
